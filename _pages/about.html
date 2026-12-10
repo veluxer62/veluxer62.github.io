@@ -120,6 +120,237 @@ permalink: /about/
                   <h3>
                     <b
                       ><a
+                        href="https://www.kakaobank.com"
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
+                        >(주)카카오뱅크</a
+                      ></b
+                    >
+                  </h3>
+                  <h4><b>백엔드 개발자</b></h4>
+                  <h3 style="font-size: 16px">
+                    사내 통합계정(IAM)·인증(SSO)·권한관리 플랫폼 개발 및
+                    운영<br />
+                  </h3>
+                  <div style="font-size: 16px; color: rgb(136, 136, 136)">
+                    <span style="font-size: 16px">Mar. 2026 ~ 현재</span><br />
+                  </div>
+                  <div class="content">
+                    <h4>배치 플랫폼 현대화 및 레거시 배치 이관</h4>
+                    <h5><b>배경</b></h5>
+                    <ul>
+                      <li>
+                        통합계정 레거시 배치가 수동·암묵적으로 운영되어 변경
+                        이력 및 실행 현황 파악이 어려움
+                      </li>
+                      <li>
+                        승인·관제·알림 체계가 없어 금융권 감사 대응과 장애
+                        대응에 부담 존재
+                      </li>
+                    </ul>
+                    <h5><b>작업/역할</b></h5>
+                    <ul>
+                      <li>
+                        멀티 모듈, 레이어드 아키텍처 + Package by Feature 기반
+                        신규 배치 플랫폼 설계 및 개발
+                      </li>
+                      <li>
+                        Quartz 클러스터링 및 스케줄 관리 API, 승인 기반 스케줄
+                        변경 워크플로우 구축
+                      </li>
+                      <li>
+                        Prometheus/Grafana 메트릭, 실패 알림, Step별 처리 이력
+                        기록 등 관제 체계 연동
+                      </li>
+                      <li>
+                        레거시와 신규 배치 결과를 자동 비교하는 검증 파이프라인을
+                        구축하여 20여 개 핵심 배치 이관
+                      </li>
+                      <li>미사용 레거시 배치 및 Deprecated API 단계적 제거</li>
+                      <li>스케줄·변경요청 관리 및 이관 검증 대시보드 개발</li>
+                    </ul>
+                    <h5><b>성과</b></h5>
+                    <ul>
+                      <li>
+                        자동 비교검증으로 숨어 있던 레거시 결함을 사전에
+                        발견하여 <b>무중단 이관</b> 달성
+                      </li>
+                      <li>
+                        성능 최적화 및 다중 인스턴스 중복 실행 방지 등 성능과
+                        안정성 향상
+                      </li>
+                      <li>
+                        승인 이력·대시보드·관제·알림이 결합된 표준 플랫폼으로
+                        전환해 운영 투명성 및 감사 대응력 강화
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>권한관리 플랫폼 고도화 및 보안 강화</h4>
+                    <h5><b>배경</b></h5>
+                    <ul>
+                      <li>
+                        역할 변경 후 캐시 불일치, LDAP/DB 부정합 등 권한 반영
+                        정합성 문제 존재
+                      </li>
+                      <li>금융권 내부통제 및 보안 컴플라이언스 요건 충족 필요</li>
+                    </ul>
+                    <h5><b>작업/역할</b></h5>
+                    <ul>
+                      <li>
+                        Keycloak·LDAP 권한 연동 정합성 개선 및 역할 변경 시 캐시
+                        선택적 무효화 구현
+                      </li>
+                      <li>
+                        서비스 관리, 롤 매핑 현황 대시보드, 권한 소명 자료
+                        다운로드 등 관리 기능 개발
+                      </li>
+                      <li>
+                        결재선 검증, 과권한 제거, 취약점 패치 및 보안성 심의
+                        대응
+                      </li>
+                      <li>Jib 전환 및 CI 캐시 최적화로 빌드·배포 속도 개선</li>
+                    </ul>
+                    <h5><b>성과</b></h5>
+                    <ul>
+                      <li>권한 반영의 실시간성과 정합성 확보</li>
+                      <li>
+                        권한 소명 자료 자동화 및 보안 보완으로 내부통제 요건
+                        충족
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>사내 인증(SSO) 플랫폼 고도화</h4>
+                    <h5><b>배경</b></h5>
+                    <ul>
+                      <li>
+                        Keycloak 기반 사내 SSO의 연동 요청 증가로 반복 수작업 및
+                        연동 리드타임 증가
+                      </li>
+                    </ul>
+                    <h5><b>작업/역할</b></h5>
+                    <ul>
+                      <li>
+                        LDAP 속성 매핑용 Keycloak 커스텀 프로바이더 개발 및 배포
+                        자동화
+                      </li>
+                      <li>
+                        MCP 사용을 위한 렐름 및 클라이언트 설정과 가이드 배포
+                      </li>
+                      <li>
+                        OIDC·SAML 신규 연동 프로세스 및 연동 가이드 표준화
+                      </li>
+                      <li>
+                        사내 인증·계정 문의 채널에서 연동 기술 지원
+                      </li>
+                    </ul>
+                    <h5><b>성과</b></h5>
+                    <ul>
+                      <li>스크립트·자동화로 대규모 설정 변경 시 수작업 오류 제거</li>
+                      <li>연동 표준화 및 온보딩 자동화로 타 팀 연동 리드타임 단축</li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>서비스 운영 안정화 및 배포 체계 개선</h4>
+                    <h5><b>배경</b></h5>
+                    <ul>
+                      <li>
+                        사내 전 구성원이 사용하는 통합계정 서비스의 응답 지연 및
+                        운영 이슈 대응 필요
+                      </li>
+                      <li>
+                        서비스별로 상이한 레거시 배포 체계로 인한 유지보수 비용
+                        및 배포 리스크 존재
+                      </li>
+                      <li>금융권 가용성 요건 충족을 위한 멀티센터 구성 필요</li>
+                    </ul>
+                    <h5><b>작업/역할</b></h5>
+                    <ul>
+                      <li>사용자 조회 및 내부 API 성능 병목 개선</li>
+                      <li>
+                        장애 발생 시 복구, 근본 원인 분석 및 회고 문서 작성
+                      </li>
+                      <li>민감정보 외부화 등 보안·운영 안정화 작업</li>
+                      <li>
+                        핵심 서비스의 배포 파이프라인을 사내 표준 플랫폼으로
+                        전환
+                      </li>
+                      <li>
+                        신규 데이터센터 서버 구축 및 멀티센터 배포 파이프라인
+                        통합
+                      </li>
+                      <li>인증서 갱신, LB·방화벽 정책 이관 등 인프라 정비</li>
+                      <li>현업 요구사항에 따른 계정·권한 기능 개선</li>
+                    </ul>
+                    <h5><b>성과</b></h5>
+                    <ul>
+                      <li>
+                        장애 복구 후 잔존 결함을 조기에 발견해 2차 장애 예방
+                      </li>
+                      <li>배포 표준화로 배포 실수 가능성 및 유지보수 비용 감소</li>
+                      <li>
+                        멀티센터 기반 고가용성 확보와 현업 요구사항의 신속한
+                        반영으로 안정적이고 신뢰할 수 있는 서비스 운영 기반 마련
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>AI 기반 개발 워크플로 자동화 및 지식 공유</h4>
+                    <h5><b>배경</b></h5>
+                    <ul>
+                      <li>
+                        배치 이관, 배포 요청, 릴리스 노트, 연동 온보딩 등 반복
+                        업무 증가
+                      </li>
+                      <li>신규 도메인(LDAP, Keycloak, 망분리 구조)의 지식 체계화 필요</li>
+                    </ul>
+                    <h5><b>작업/역할</b></h5>
+                    <ul>
+                      <li>
+                        Claude Code 기반 커스텀 스킬 20종 이상 구축 (작업 시작,
+                        멀티모델 병렬 리뷰, 이관 검증, 배포 요청, 릴리스 노트 등)
+                      </li>
+                      <li>
+                        LLM 토큰 과다 사용 원인 분석 및 모델 라우팅 조정으로
+                        비용 최적화
+                      </li>
+                      <li>
+                        학습 자료, 아키텍처, 운영 가이드, 릴리스 노트 등
+                        적극적인 문서화로 팀내 협업 및 생산성 향상 기여
+                      </li>
+                    </ul>
+                    <h5><b>성과</b></h5>
+                    <ul>
+                      <li>
+                        자동화 스킬을 팀에 배포하여 팀 전체의 반복 업무 부담
+                        감소
+                      </li>
+                      <li>학습 내용을 문서화하여 신규 입사자 온보딩 자산으로 활용</li>
+                    </ul>
+                  </div>
+
+                  <div class="content">
+                    <h4>사용 기술</h4>
+                    <ul>
+                      <li>Kotlin</li>
+                      <li>Spring Boot / Spring Batch / Quartz</li>
+                      <li>Spring Data JDBC</li>
+                      <li>MySQL</li>
+                      <li>Keycloak / LDAP</li>
+                      <li>Typescript / React / Vue</li>
+                      <li>Docker / Jib / GitLab CI</li>
+                      <li>Prometheus / Grafana</li>
+                      <li>Claude Code / OpenCode</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="row" title="">
+                <div class="col-xs-8 col-sm-9 item">
+                  <h3>
+                    <b
+                      ><a
                         href="https://spoqa.co.kr"
                         target="_blank"
                         rel="nofollow noopener noreferrer"
@@ -132,7 +363,7 @@ permalink: /about/
                     백엔드 개발팀 총괄 및 키친보드 서비스 서버/백오피스 개발<br />
                   </h3>
                   <div style="font-size: 16px; color: rgb(136, 136, 136)">
-                    <span style="font-size: 16px">Mar. 2021 ~ 현재</span><br />
+                    <span style="font-size: 16px">Mar. 2021 ~ Feb. 2026</span><br />
                   </div>
                   <div class="content">
                     <h4>유통사 팀 관리 기능 추가</h4>
