@@ -109,6 +109,296 @@ permalink: /about/en/
                   <h3>
                     <b
                       ><a
+                        href="https://www.kakaobank.com"
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
+                        >KakaoBank Corp.</a
+                      ></b
+                    >
+                  </h3>
+                  <h4><b>Backend Developer</b></h4>
+                  <h3 style="font-size: 16px">
+                    Developing and operating the internal identity (IAM),
+                    authentication (SSO) and authorization platforms<br />
+                  </h3>
+                  <div style="font-size: 16px; color: rgb(136, 136, 136)">
+                    <span style="font-size: 16px">Mar. 2026 ~ Present</span><br />
+                  </div>
+                  <div class="content">
+                    <h4>Batch Platform Modernization & Legacy Batch Migration</h4>
+                    <h5><b>Background</b></h5>
+                    <ul>
+                      <li>
+                        Legacy identity batches were run manually and implicitly,
+                        making change history and execution status hard to track.
+                      </li>
+                      <li>
+                        The lack of approval, monitoring and alerting burdened
+                        financial audit compliance and incident response.
+                      </li>
+                    </ul>
+                    <h5><b>Work</b></h5>
+                    <ul>
+                      <li>
+                        Designed and developed a new batch platform based on a
+                        multi-module, layered architecture with Package by
+                        Feature.
+                      </li>
+                      <li>
+                        Built Quartz clustering, a schedule management API and
+                        an approval-based schedule change workflow.
+                      </li>
+                      <li>
+                        Integrated monitoring including Prometheus/Grafana
+                        metrics, failure alerts and per-step execution history.
+                      </li>
+                      <li>
+                        Migrated about 20 core batches with a verification
+                        pipeline that automatically compares legacy and new
+                        batch results.
+                      </li>
+                      <li>
+                        Phased out unused legacy batches and deprecated APIs.
+                      </li>
+                      <li>
+                        Developed dashboards for schedule/change request
+                        management and migration verification.
+                      </li>
+                    </ul>
+                    <h5><b>Outcome</b></h5>
+                    <ul>
+                      <li>
+                        Achieved <b>zero-downtime migration</b> by catching
+                        hidden legacy defects in advance through automated
+                        comparison.
+                      </li>
+                      <li>
+                        Improved performance and stability through optimization
+                        and prevention of duplicate execution across multiple
+                        instances.
+                      </li>
+                      <li>
+                        Strengthened operational transparency and audit
+                        readiness with a standard platform combining approval
+                        history, dashboards, monitoring and alerts.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>Authorization Platform Enhancement & Security Hardening</h4>
+                    <h5><b>Background</b></h5>
+                    <ul>
+                      <li>
+                        Permission consistency issues such as cache mismatches
+                        after role changes and LDAP/DB inconsistencies.
+                      </li>
+                      <li>
+                        Needed to meet financial internal control and security
+                        compliance requirements.
+                      </li>
+                    </ul>
+                    <h5><b>Work</b></h5>
+                    <ul>
+                      <li>
+                        Improved Keycloak/LDAP permission consistency and
+                        implemented selective cache invalidation on role
+                        changes.
+                      </li>
+                      <li>
+                        Developed management features including service
+                        management, a role mapping dashboard and permission
+                        justification report downloads.
+                      </li>
+                      <li>
+                        Handled approval line validation, removal of excessive
+                        privileges, vulnerability patches and security reviews.
+                      </li>
+                      <li>
+                        Sped up builds and deployments by switching to Jib and
+                        optimizing CI caching.
+                      </li>
+                    </ul>
+                    <h5><b>Outcome</b></h5>
+                    <ul>
+                      <li>Ensured real-time and consistent permission updates.</li>
+                      <li>
+                        Met internal control requirements through automated
+                        permission justification reports and security
+                        improvements.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>Internal Authentication (SSO) Platform Enhancement</h4>
+                    <h5><b>Background</b></h5>
+                    <ul>
+                      <li>
+                        Growing integration requests to the Keycloak-based
+                        internal SSO increased repetitive manual work and
+                        integration lead time.
+                      </li>
+                    </ul>
+                    <h5><b>Work</b></h5>
+                    <ul>
+                      <li>
+                        Developed a custom Keycloak provider for LDAP attribute
+                        mapping and automated its deployment.
+                      </li>
+                      <li>
+                        Configured realms and clients for MCP usage and
+                        published a guide.
+                      </li>
+                      <li>
+                        Standardized the OIDC/SAML integration process and
+                        integration guides.
+                      </li>
+                      <li>
+                        Provided integration support in the internal
+                        authentication/account help channels.
+                      </li>
+                    </ul>
+                    <h5><b>Outcome</b></h5>
+                    <ul>
+                      <li>
+                        Eliminated manual errors in large-scale configuration
+                        changes through scripting and automation.
+                      </li>
+                      <li>
+                        Shortened integration lead time for other teams through
+                        standardization and onboarding automation.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>Service Stabilization & Deployment Improvement</h4>
+                    <h5><b>Background</b></h5>
+                    <ul>
+                      <li>
+                        Needed to address response latency and operational
+                        issues in the identity service used by all employees.
+                      </li>
+                      <li>
+                        Inconsistent legacy deployment setups per service
+                        caused maintenance costs and deployment risks.
+                      </li>
+                      <li>
+                        Needed a multi-center setup to meet financial
+                        availability requirements.
+                      </li>
+                    </ul>
+                    <h5><b>Work</b></h5>
+                    <ul>
+                      <li>
+                        Resolved performance bottlenecks in user lookup and
+                        internal APIs.
+                      </li>
+                      <li>
+                        Led incident recovery, root cause analysis and
+                        postmortem documentation.
+                      </li>
+                      <li>
+                        Performed security and operational stabilization such as
+                        externalizing sensitive configuration.
+                      </li>
+                      <li>
+                        Migrated deployment pipelines of core services to the
+                        company's standard platform.
+                      </li>
+                      <li>
+                        Set up servers in a new data center and unified
+                        multi-center deployment pipelines.
+                      </li>
+                      <li>
+                        Maintained infrastructure including certificate renewal
+                        and LB/firewall policy migration.
+                      </li>
+                      <li>
+                        Improved account and permission features based on
+                        business requirements.
+                      </li>
+                    </ul>
+                    <h5><b>Outcome</b></h5>
+                    <ul>
+                      <li>
+                        Prevented secondary incidents by detecting residual
+                        defects early after recovery.
+                      </li>
+                      <li>
+                        Reduced deployment mistakes and maintenance costs
+                        through standardized deployments.
+                      </li>
+                      <li>
+                        Established a stable and reliable service foundation
+                        through multi-center high availability and quick
+                        response to business requirements.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="content">
+                    <h4>AI-driven Development Workflow Automation & Knowledge Sharing</h4>
+                    <h5><b>Background</b></h5>
+                    <ul>
+                      <li>
+                        Increasing repetitive work such as batch migration,
+                        deployment requests, release notes and integration
+                        onboarding.
+                      </li>
+                      <li>
+                        Needed to organize knowledge of new domains (LDAP,
+                        Keycloak, network separation).
+                      </li>
+                    </ul>
+                    <h5><b>Work</b></h5>
+                    <ul>
+                      <li>
+                        Built 20+ custom Claude Code skills (task kickoff,
+                        multi-model parallel review, migration verification,
+                        deployment requests, release notes, etc.).
+                      </li>
+                      <li>
+                        Optimized LLM costs by analyzing excessive token usage
+                        and adjusting model routing.
+                      </li>
+                      <li>
+                        Contributed to team collaboration and productivity
+                        through active documentation of learning materials,
+                        architecture, operation guides and release notes.
+                      </li>
+                    </ul>
+                    <h5><b>Outcome</b></h5>
+                    <ul>
+                      <li>
+                        Reduced repetitive workload across the team by
+                        distributing automation skills.
+                      </li>
+                      <li>
+                        Documented learnings now serve as onboarding assets for
+                        new team members.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="content">
+                    <h4>Skills</h4>
+                    <ul>
+                      <li>Kotlin</li>
+                      <li>Spring Boot / Spring Batch / Quartz</li>
+                      <li>Spring Data JDBC</li>
+                      <li>MySQL</li>
+                      <li>Keycloak / LDAP</li>
+                      <li>Typescript / React / Vue</li>
+                      <li>Docker / Jib / GitLab CI</li>
+                      <li>Prometheus / Grafana</li>
+                      <li>Claude Code / OpenCode</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="row" title="">
+                <div class="col-xs-8 col-sm-9 item">
+                  <h3>
+                    <b
+                      ><a
                         href="https://spoqa.co.kr"
                         target="_blank"
                         rel="nofollow noopener noreferrer"
@@ -121,7 +411,7 @@ permalink: /about/en/
                     Responsible for managing the backend development team and developing the Kitchen Board server<br />
                   </h3>
                   <div style="font-size: 16px; color: rgb(136, 136, 136)">
-                    <span style="font-size: 16px">Mar. 2021 ~ Present</span><br />
+                    <span style="font-size: 16px">Mar. 2021 ~ Feb. 2026</span><br />
                   </div>
                   <div class="content">
                     <h4>User Authentication Feature Improvement</h4>
